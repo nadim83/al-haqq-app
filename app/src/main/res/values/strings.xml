@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Al-Haqq</string>
+    <string name="app_name_bn">আল-হাক্ক</string>
+    <string name="app_tagline">সত্য ও তুলনামূলক ধর্মতত্ত্ব স্টুডিও</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_topics">৫০০ বিষয়</string>
+    <string name="nav_compare">তুলনা</string>
+    <string name="nav_qa">প্রশ্নোত্তর</string>
+    <string name="nav_dialogue">ডায়ালগ</string>
+    <string name="cd_refresh">পুনরায় লোড করুন</string>
+    <string name="cd_bookmarks">সংরক্ষিত বুকমার্ক</string>
+    <string name="cd_theme_toggle">থিম পরিবর্তন করুন</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_send_message">প্রশ্ন পাঠান</string>
+    <string name="cd_copy_text">কপি করুন</string>
+    <string name="cd_share_text">শেয়ার করুন</string>
+    <string name="cd_save_bookmark">সংরক্ষণ করুন</string>
+    <string name="cd_remove_bookmark">সংরক্ষণ সরান</string>
+    <string name="cd_delete_item">মুছে ফেলুন</string>
+    <string name="cd_new_chat">নতুন আলোচনা</string>
+    <string name="cd_hero_banner">আল-হাক্ক স্যাংকচুয়ারি ব্যানার</string>
+    <string name="cd_scriptures_banner">প্রাচীন ধর্মগ্রন্থের পান্ডুলিপি</string>
+    <string name="cd_dialogue_emblem">সত্য ও প্রজ্ঞার জ্যামিতিক প্রতীক</string>
+    <string name="error_empty_response">উত্তর পাওয়া যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="error_timeout">সময় শেষ হয়ে গেছে। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="widget_daily_header">আল-হাক্ক • আজকের আয়াত</string>
+    <string name="widget_daily_description">প্রতিদিন নতুন একটি কুরআনের আয়াত ও হাদীস সংক্ষিপ্ত ব্যাখ্যাসহ হোম স্ক্রিনে দেখুন।</string>
+    <string name="widget_switch_to_hadith">হাদীস</string>
+    <string name="widget_switch_to_ayah">আয়াত</string>
+    <string name="widget_next_label">পরবর্তী ↻</string>
+</resources>

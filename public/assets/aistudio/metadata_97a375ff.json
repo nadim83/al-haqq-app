@@ -1,0 +1,8 @@
+{
+  "name": "Remix Al-Haqq: Comparative Faiths \u0026 Quran Studio",
+  "description": "A stunning Islamic \u0026 comparative religion application featuring verse comparisons (Quran, Bible, Vedas, Buddhism), Dr. Zakir Naik style scholarly Q\u0026A, and interactive dialogue tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
